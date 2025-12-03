@@ -17,9 +17,9 @@ They are **not patent applications**, not patent pending, and are **explicitly d
 
 ## Current Defensive Publications
 
-| File | Publication Date | Title |
-|------|-------|------------------|
-
+| File | Publication Date | Title | TDCommons Link |
+|------|-------|------------------|---|
+| [wireless-coxbox.md](wireless-coxbox.md) | 2025-12-02 | Wireless, Fully-Sealed Coxswain Audio Transmission System With Modular Boat Electronics, Wireless Charging, and No Exposed User-Side Electrical Connections |[TDCommons.org](https://www.tdcommons.org/dpubs_series/8948/) |
 
 Additional disclosures will be added as new combinations or variations are documented.
 
@@ -27,7 +27,7 @@ Additional disclosures will be added as new combinations or variations are docum
 
 | File | Title |
 |------|------------------|
-| [wireless-coxbox.md](wireless-coxbox.md) | Wireless, Fully-Sealed Coxswain Audio Transmission System With Modular Boat Electronics, Wireless Charging, and No Exposed User-Side Electrical Connections |
+
 
 ## Legal Effect
 
